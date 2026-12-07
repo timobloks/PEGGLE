@@ -36,3 +36,5 @@ Jedi Trials (Challenges): Specifieke puzzel-uitdagingen, zoals "Raak alle 25 ora
 
 Doelgroep & Monetisatie
 Een premium release voor PC, consoles en Nintendo Switch (€19,99) of een eerlijke mobiele release zonder agressieve timers, met cosmetische skins (verschillende kleuren energieballen, alternatieve achtergronden) en uitbreidingspakketten rondom The Mandalorian of The Clone Wars.
+<img width="1788" height="1026" alt="Schermafbeelding 2026-12-07 094307" src="https://github.com/user-attachments/assets/d8c9e7f0-9298-470b-b76e-abad3855460d" />
+
